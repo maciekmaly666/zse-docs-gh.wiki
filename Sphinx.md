@@ -1,17 +1,20 @@
-## Narzedzie JavaDoc
+## Narzedzie Sphinx
 
-Link: https://docs.oracle.com/javase/9/javadoc/javadoc-command.htm
+Link:  https://www.sphinx-doc.org/en/master/usage/quickstart.html
 
 ## Instalacja
 
-To narzędzie jest dostarczane wraz z `JDK` przez firmę Oracle
+To narzędzie jest dostępne jako moduł do instalacji z managera pakietów pip przez społeczność Python'a
+
+`pip install sphinx`
+
+`python3 -m pip install sphinx`
 
 ## Użycie
+`sphinx-quickstart`
 
-`javadoc [packages|source-files] [options][@files]`
+`sphinx-build -b [format] [sourcedir] [builddir]`
 
-`javadoc MojaKlasa.java`
+`sphinx-build -b html katalogKlas mojaDokumentacja`
 
-
-`javadoc *.java`
 ## Wyniki 
