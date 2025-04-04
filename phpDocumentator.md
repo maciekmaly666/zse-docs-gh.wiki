@@ -11,3 +11,4 @@ To narzędzie jest dostępne do pobrania jako PHParchiwum `phar` przez ?społecz
 
 
 ## Wyniki 
+![obraz](https://github.com/user-attachments/assets/bfd3362c-75b5-4160-a181-d3c68f33d652)
