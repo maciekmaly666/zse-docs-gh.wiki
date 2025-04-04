@@ -21,3 +21,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 
 
 ## Wyniki 
+![obraz](https://github.com/user-attachments/assets/af1992de-271c-477e-91bb-1e05875f8474)
